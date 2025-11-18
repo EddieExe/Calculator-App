@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fully Working Calculator with Light/Dark Mode</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+
+<body>
+    <button id="toggleModeBtn" class="toggle-btn" aria-label="Toggle Light/Dark Mode">Switch to Dark Mode</button>
+
+    <div id="calculator" class="calculator light-mode" role="region" aria-label="Calculator">
+        <div class="calc-mic" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+                <path
+                    d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5.35-3a5.986 5.986 0 0 1-4.35 5.76V21h-2v-3.24A5.979 5.979 0 0 1 6.65 12h2.07a3.919 3.919 0 0 0 7.56 0h2.07z" />
+            </svg>
+        </div>
+        <div class="calc-display">
+            <div class="calc-equation" id="calcEquation">0</div>
+            <div class="calc-result" id="calcResult">0</div>
+        </div>
+        <div class="calc-keys" role="group" aria-label="Calculator keypad">
+            <button class="calc-btn" type="button" data-action="clear">C</button>
+            <button class="calc-btn" type="button" data-action="plus-minus">±</button>
+            <button class="calc-btn" type="button" data-action="percent">%</button>
+            <button class="calc-btn operand" type="button" data-action="divide">÷</button>
+
+            <button class="calc-btn" type="button" data-digit="7">7</button>
+            <button class="calc-btn" type="button" data-digit="8">8</button>
+            <button class="calc-btn" type="button" data-digit="9">9</button>
+            <button class="calc-btn operand" type="button" data-action="multiply">×</button>
+
+            <button class="calc-btn" type="button" data-digit="4">4</button>
+            <button class="calc-btn" type="button" data-digit="5">5</button>
+            <button class="calc-btn" type="button" data-digit="6">6</button>
+            <button class="calc-btn operand" type="button" data-action="subtract">−</button>
+
+            <button class="calc-btn" type="button" data-digit="1">1</button>
+            <button class="calc-btn" type="button" data-digit="2">2</button>
+            <button class="calc-btn" type="button" data-digit="3">3</button>
+            <button class="calc-btn operand" type="button" data-action="add">+</button>
+
+            <button class="calc-btn" style="grid-column: span 2;" type="button" data-digit="0">0</button>
+            <button class="calc-btn" type="button" data-digit=".">.</button>
+            <button class="calc-btn operand" type="button" data-action="equals">=</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
